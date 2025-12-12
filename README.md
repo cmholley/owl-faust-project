@@ -1,4 +1,6 @@
 # Faust Demo
+test
+
 The purpose of this project is to experiment with the [Faust Python library](https://faust.readthedocs.io/en/latest/introduction.html), which provides a simple, pure python implemenation of stream processing features similar to technologies like kstreams.
 
 This project reads a stream of `player_stats`, which represent stats from a game of [Overwatch](https://playoverwatch.com/en-us/), including `player_name`, `damage` and `healing` for that game. The app records the average and top values for healing and damage of a player, persisting these aggregates to [Table](https://faust.readthedocs.io/en/latest/userguide/tables.html).
